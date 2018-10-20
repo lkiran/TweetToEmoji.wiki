@@ -9,3 +9,5 @@
 | 10 Oct 2018 | Twitter Developer Account application | 1 hour | 2 hours |
 | 12 Oct 2018 | Specify requirements and design mockup | 7 hours | 4 hours |
 | 20 Oct 2018 | Create Django Project | 1 hour | 2 hours |
+| 20 Oct 2018 | Implement Twitter Authentication | 2 hours | 2 hours |
+| 20 Oct 2018 | Create Local Database| 1 hour | 1.5 hours |
