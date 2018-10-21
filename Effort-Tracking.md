@@ -10,4 +10,6 @@
 | 12 Oct 2018 | Specify requirements and design mockup | 7 hours | 4 hours |
 | 20 Oct 2018 | Create Django Project | 1 hour | 2 hours |
 | 20 Oct 2018 | Implement Twitter Authentication | 2 hours | 2 hours |
-| 20 Oct 2018 | Create Local Database| 1 hour | 1.5 hours |
+| 20 Oct 2018 | Create Local Database | 1 hour | 1.5 hours |
+| 20 Oct 2018 | Download emoji list | 3 hours | 2 hours |
+| 21 Oct 2018 | Download emoji list | 3 hours | 2.5 hours |
