@@ -1,5 +1,5 @@
-1. Tweet contents will converted to emoji list.
-2. Greeting page will display public tweets and releted emoji list.
+1. The system will convert Tweet contents to emoji list.
+2. The greeting page will display public tweets and related emoji list.
 3. Users will be able to connect their accounts.
 4. Users will see their tweets as emoji list on greeting page.
 5. Users will rate conversion of each tweet to emoji list by clicking "like" or "hate" buttons.
