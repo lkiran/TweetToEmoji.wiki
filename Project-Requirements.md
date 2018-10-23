@@ -3,7 +3,7 @@
 3. Users will be able to connect their accounts.
 4. Users will see their tweets as emoji list on greeting page.
 5. Users will rate conversion of each tweet to emoji list by clicking "like" or "hate" buttons.
-6. Users will suggest emoji for keywords to improve the conversion.
+6. Users will suggest emojis and keywords to improve the conversion.
 7. The local database will store keyword representations of emojis.
 
 ![Website Mock-up](https://user-images.githubusercontent.com/15219328/46890449-99b0e980-ce6f-11e8-982e-92c71c55fcbd.jpg)
