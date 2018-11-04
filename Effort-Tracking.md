@@ -13,3 +13,5 @@
 | 20 Oct 2018 | Create Local Database | 1 hour | 1.5 hours |
 | 20 Oct 2018 | Download emoji list | 3 hours | 2 hours |
 | 21 Oct 2018 | Download emoji list | 3 hours | 2.5 hours |
+| 4 Nov 2018 | Try Twitter Search on API | 2 hours | 2.5 hours |
+| 4 Nov 2018 | Try converting an example tweet to emoji | 2 hours | 2 hours |
