@@ -1,6 +1,6 @@
-1. The system will convert Tweet contents to emoji list.
-1. The system will display a greeting page which best-converted tweets and related emoji are listed.
-1. Users will be able to see converted tweets in their accounts.
+1. The system will convert tweet contents to emoji list.
+1. The system will display a greeting page which contains the best-converted (most voted up) tweets.
+1. Users will be able to see converted tweets from their accounts.
 1. Users will be able to convert a tweet with a tweet-id.
 1. Users will rate conversion of each tweet to emoji list.
 1. Users will suggest emoji-keyword pairs to help the improvement of the conversion.
