@@ -2,8 +2,8 @@
 
 ***
 
-| Date-Time | Description | Estimated Time | Time Spent (so far) |
-| --------- | :-----------: | :----------: | -----:|
+| Date | Description | Estimated Time | Time Spent (so far) |
+| :--------- | :-----------: | :----------: | -----:|
 | 30 Sep 2018 | Creating the Repo | 2 hours | 2 hours |
 | 7 Oct 2018 | Improving the repo | 3 hours | 3 hours |
 | 10 Oct 2018 | Twitter Developer Account application | 1 hour | 2 hours |
@@ -15,3 +15,4 @@
 | 21 Oct 2018 | Download emoji list | 3 hours | 2.5 hours |
 | 4 Nov 2018 | Try Twitter Search on API | 2 hours | 2.5 hours |
 | 4 Nov 2018 | Try converting an example tweet to emoji | 2 hours | 2 hours |
+| 10 Nov 2018 | Try converting some words with synonyms to emoji | 4 hours | 4 hours |
