@@ -6,4 +6,4 @@
 Coming soon!
 
 ### Sequence Diagram
-Coming soon!
+![sequence diagram](https://github.com/lkiran/TweetToEmoji/blob/master/sequence.png)
