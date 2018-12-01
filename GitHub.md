@@ -6,7 +6,9 @@
 Following git commands deletes the last commit from the master branch.
 `git reset --soft HEAD^ && git push origin master --force`
 
-Current branch `git branch`
+To learn the current branch `git branch`
+
+To see the changes `git status`
 
 Add all files to commit ` git add -A`
 
