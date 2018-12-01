@@ -11,9 +11,8 @@ Following git commands deletes the last commit from master branch.
 
 Current branch `git branch`
 
-Add all files to commit ` git add .`
+Add all files to commit ` git add -A`
 
 Commit specified changes `git commit -m "<commit title>"`
 
 Push to specified branch git `push origin <branch name>`
-
