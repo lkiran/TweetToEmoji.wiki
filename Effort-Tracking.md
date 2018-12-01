@@ -18,3 +18,4 @@
 | 10 Nov 2018 | Try converting some words with synonyms to emoji | 4 hours | 4 hours |
 | 10 Nov 2018 | Preparing sequence and Use-case diagrams | 4 hours | 5 hours |
 | 24 Nov 2018 | User-interface implementation | 6 hours | 6 hours |
+| 24 Dec 2018 | Website Deployment on an AWS ES2 cloud | 4 hours | 8 hours |
