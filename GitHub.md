@@ -15,3 +15,5 @@ Add all files to commit ` git add -A`
 Commit specified changes `git commit -m "<commit title>"`
 
 Push to specified branch git `push origin <branch name>`
+
+Undo all pending changes `git reset --hard` 
