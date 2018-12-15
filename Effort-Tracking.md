@@ -21,3 +21,4 @@
 | 1 Dec 2018 | Website Deployment on an AWS EC2 cloud | 4 hours | 8 hours |
 | 8 Dec 2018 | Unit Testing | 4 hours | 4 hours |
 | 15 Dec 2018 | Issue & Milestone review | 1 hours | 1 hours |
+| 15 Dec 2018 | Tweet converter improvements | 3 hours | 3 hours |
