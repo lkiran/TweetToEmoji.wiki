@@ -19,4 +19,5 @@
 | 10 Nov 2018 | Preparing sequence and Use-case diagrams | 4 hours | 5 hours |
 | 24 Nov 2018 | User-interface implementation | 6 hours | 6 hours |
 | 1 Dec 2018 | Website Deployment on an AWS EC2 cloud | 4 hours | 8 hours |
-| 8 Dec 2018 | Unit Testing | 4 hours | 4 hour
+| 8 Dec 2018 | Unit Testing | 4 hours | 4 hours |
+| 15 Dec 2018 | Issue & Milestone review | 1 hours | 1 hours |
