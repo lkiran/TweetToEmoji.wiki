@@ -22,3 +22,4 @@
 | 8 Dec 2018 | Unit Testing | 4 hours | 4 hours |
 | 15 Dec 2018 | Issue & Milestone review | 1 hours | 1 hours |
 | 15 Dec 2018 | Tweet converter improvements | 3 hours | 3 hours |
+| 16 Dec 2018 | Diagram Review | 3 hours | 3 hours |
