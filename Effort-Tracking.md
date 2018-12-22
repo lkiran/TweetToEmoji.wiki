@@ -23,3 +23,4 @@
 | 15 Dec 2018 | Issue & Milestone review | 1 hours | 1 hours |
 | 15 Dec 2018 | Tweet converter improvements | 3 hours | 3 hours |
 | 16 Dec 2018 | Diagram Review | 3 hours | 3 hours |
+| 22 Dec 2018 | Pair Voting Implementation | 3 hours | 3 hours |
