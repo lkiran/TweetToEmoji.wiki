@@ -24,3 +24,6 @@
 | 15 Dec 2018 | Tweet converter improvements | 3 hours | 3 hours |
 | 16 Dec 2018 | Diagram Review | 3 hours | 3 hours |
 | 22 Dec 2018 | Pair Voting Implementation | 3 hours | 3 hours |
+| 23 Dec 2018 | Bug Fixes | 2 hours | 2 hours |
+| 23 Dec 2018 | Documentation | 3 hours | 3 hours |
+| 24 Dec 2018 | Documentation | 6 hours | 6 hours |
